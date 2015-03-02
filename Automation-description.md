@@ -11,3 +11,7 @@ In solo teambuilder, application will automatically press `Ready` when the room 
 # Teambuilder - captain
 
 Players that join the group will be automatically accepted. For every player, welcome message can be sent. This feature is discouraged however, as it looks very suspicious. When all players are present in lobby, another message can be sent to encourage them to press `Ready`. Once everybody is ready, application will be started.
+
+# Blind pick lobby
+
+Defined call lane text will be called and defined champion name will be searched. Note that for most champion, full name is no necessary. For example, "*Cait*" is enough to match "*Caitlin*".
