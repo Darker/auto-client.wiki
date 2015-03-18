@@ -3,7 +3,12 @@
 This project is dedicated to automation of annoying tasks in the PVP.net Client. Once completed, this application should be able to take over from login to the point where you enter the game. Currently supported features:
 
  - Auto accept Blind/Ranked/ARAM queue
- - Automatically pick champion and call lane
+ - Blind pick automations
+   - Auto select champion
+   - Auto call lane
+   - Auto select rune page
+   - Auto select masteries
+   - **Remember settings for every champion**
  - Teambuilder automation
    - Solo
       - Accept group automatically
