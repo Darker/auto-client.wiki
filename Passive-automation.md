@@ -9,7 +9,7 @@ Every task will show one of three icons:
    This means that the action was disabled and will never run. If you disable running action it will be stopped immediately.
  - ![orange vertical lines](https://raw.githubusercontent.com/Darker/auto-client/master/resources/paused.png) **Paused**
 
-   Indicates action that is enable and will be started under the right circumstances.
+   Indicates action that is enabled and will be started under the right circumstances.
  - ![green play icon](https://raw.githubusercontent.com/Darker/auto-client/master/resources/running.png) **Running**
 
    Indicates that this action is running right now. While most actions do take just few seconds, some might last longer.
