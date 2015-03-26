@@ -10,7 +10,7 @@ Every task will show one of three icons:
  - ![orange vertical lines](https://raw.githubusercontent.com/Darker/auto-client/master/resources/paused.png) **Paused**
 
    Indicates action that is enable and will be started under the right circumstances.
- - ![orange vertical lines](https://raw.githubusercontent.com/Darker/auto-client/master/resources/running.png) **Running**
+ - ![green play icon](https://raw.githubusercontent.com/Darker/auto-client/master/resources/running.png) **Running**
 
    Indicates that this action is running right now. While most actions do take just few seconds, some might last longer.
 
@@ -22,4 +22,9 @@ Every action has slightly different behaviour which will be described bellow.
 
 Will automatically press Launch when PVP patcher starts and the launch button is available. Great to automatically enter game when waiting for updates.
 
-To login on different server, you'll need to disable this.
+To login on different server, you'll need to disable this temporarily.
+
+## Auto queue
+
+After game, this robot will automatically call defined text (if any text was defined), such as *GG wp*. After this, robot will try to requeue you. Doesn't work with custom games and team-builder (because teambuilder always requires you to select champion).
+
