@@ -1,6 +1,12 @@
 # PVP.net automation
 
-This project is dedicated to automation of annoying tasks in the PVP.net Client. Once completed, this application should be able to take over from login to the point where you enter the game. Currently supported features:
+This project is dedicated to automation of annoying tasks in the PVP.net Client. Once completed, this application should be able to take over from login to the point where you enter the game.
+
+**This wiki always refers to the source code. Some documented features may not yet be available in latest release archive.**
+
+##Features
+
+Currently supported features:
 
  - Auto accept Blind/Ranked/ARAM queue
  - Blind pick automations
