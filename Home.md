@@ -25,5 +25,9 @@ Currently supported features:
       - Call a message to make players go Ready once the room is full
  - Team lobby automation
    - Start queue once there are no more "Pending" players
+ - [Passive automated functions](https://github.com/Darker/auto-client/wiki/Passive-automation)
+   - [Auto login](https://github.com/Darker/auto-client/wiki/Passive-automation#auto-login)
+   - [Auto requeue (known as auto queue)](https://github.com/Darker/auto-client/wiki/Passive-automation#auto-queue)
+   - [Auto click launch in the LOL patcher](https://github.com/Darker/auto-client/wiki/Passive-automation#auto-launch)
 
 The application can be conveniently started using `Start` button and stopped likewise.
