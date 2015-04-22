@@ -1,12 +1,7 @@
-# GUI description
-
-As the application is now under heavy and fast development, GUI is subject to continuous changes. I'll try to be as up to date as possible.
-
-# GUI structure
+# Schematic structure
 
 * Top menu
   * Settings
-    * Set chat delay
     * Disable client attention requests
     * Detect game lobby
   * Display
