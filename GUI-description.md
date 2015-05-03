@@ -37,16 +37,16 @@ Bellow, see the descriptions for individual items:
 
 ## Tabs
   
-# Blind pick lobby - Champion name
+### Blind pick lobby - Champion name
 Type the name of the champion you want to be automatically selected when you're matched in blind pick lobby.
 
-# Blind pick lobby - Champion name - Save settings
+### Blind pick lobby - Champion name - Save settings
 When you type in a champion name, you will be allowed to save the current blind pick lobby settings for this champion.
-# Blind pick lobby - Champion name - Delete settings
+### Blind pick lobby - Champion name - Delete settings
 Delete settings for this champion. From now on, the default settings will be used for him.
-# Blind pick lobby - Call text
+### Blind pick lobby - Call text
 Given text will be called in lobby chat as soon as you appear in standard lobby. If you do not type anything, nothing will be said.
-# Blind pick lobby - Summoner spells
+### Blind pick lobby - Summoner spells
 
 
 
