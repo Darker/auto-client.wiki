@@ -38,6 +38,7 @@ Bellow, see the descriptions for individual items:
 ## Tabs
   
 ### Blind pick lobby - Champion name
+![Blind pick lobby - Champion name](http://i.imgur.com/15rRdLK.png)  
 Type the name of the champion you want to be automatically selected when you're matched in blind pick lobby.
 
 ### Blind pick lobby - Champion name - Save settings
