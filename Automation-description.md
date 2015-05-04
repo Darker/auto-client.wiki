@@ -15,3 +15,7 @@ Players that join the group will be automatically accepted. For every player, we
 # Blind pick lobby
 
 Defined call lane text will be called and defined champion name will be searched. Note that for most champion, full name is no necessary. For example, "*Cait*" is enough to match "*Caitlin*".
+
+# Invite lobby
+
+If enabled, application will wait for all invited friends to accept or decline and then start the game automatically. If someone leaves the invite pending, the game will not be started.
