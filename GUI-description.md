@@ -66,6 +66,10 @@ Will click on the Runes dropdown and select the item depending on the number you
 
 
 ### Team builder - Enabled
+![Team builder - Enabled](http://i.imgur.com/TkJzm7I.png)
 Enable/disable teambuilder functionality. This setting will not have effect if the teambuilder mode is already active. Read more about [teambuilder here](Automation-description#teambuilder---solo).
+### Team builder - Auto-Start
+![Team builder - Auto-Start](http://i.imgur.com/nNTxtFK.png)
+If enabled, the game will be automatically started when everybody clicks Ready button. This only works if you're captain of the team.
 
 
