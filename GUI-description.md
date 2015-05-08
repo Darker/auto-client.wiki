@@ -1,9 +1,13 @@
 # Schematic structure
 
 * Top menu
-  * Settings
+  * Tools
     * Disable client attention requests
-    * Detect game lobby
+    * Restart as administrator...
+    * Debug
+      * Detect game lobby
+      * Show current screenshot
+      * Create remote window
   * Display
     * Show in system tray
     * Minimize to tray
