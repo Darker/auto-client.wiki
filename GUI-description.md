@@ -19,15 +19,15 @@
     * Auto queue
     * Auto login
   * Start/stop button
-* Tabs
-  * Blind pick lobby
-    * Champion name
-       * Save configuration
-       * Delete configuration
-    * Call text
-    * Summoner spells
-    * Mastery page
-    * Rune page
+* [Tabs](https://github.com/Darker/auto-client/wiki/GUI-description#tabs)
+  * [Blind pick lobby](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby)
+    * [Champion name](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---champion-name)
+       * [Save configuration](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---champion-name---save-settings)
+       * [Delete configuration](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---champion-name---delete-settings)
+    * [Call text](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---call-text)
+    * [Summoner spells](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---summoner-spells)
+    * [Rune page](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---rune-page)
+    * [Mastery page](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---mastery-page)
   * Team builder
     * Enabled
     * Auto-start
@@ -41,6 +41,8 @@
 Bellow, see the descriptions for individual items:
 
 ## Tabs
+### Blind pick lobby
+Blind pick lobby is actually any lobby that has the standard 5v5 view. Blind pick lobby will activate on ARAM, blind pick and draft pick lobbies. But in case of draft pick, champion autopick will NOT work.
   
 ### Blind pick lobby - Champion name
 ![Blind pick lobby - Champion name](http://i.imgur.com/15rRdLK.png)  
@@ -56,7 +58,7 @@ Delete settings for this champion. From now on, the default settings will be use
 ![Blind pick lobby - Call text](http://i.imgur.com/aOY4ea1.png)  
 Given text will be called in lobby chat as soon as you appear in standard lobby. If you do not type anything, nothing will be said.
 ### Blind pick lobby - Summoner spells
-![Blind pick lobby - Summoner spells](http://i.imgur.com/31gcuV1.png)  
+![Blind pick lobby - Summoner spells](http://i.imgur.com/31gcuV1.png)   
 Will chose the selected summoner spell(s) as you enter the lobby. If you don't want to change the spell(s), select the no spell image.
 
 ### Blind pick lobby - Mastery page  
