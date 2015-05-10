@@ -28,8 +28,8 @@
     * [Summoner spells](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---summoner-spells)
     * [Rune page](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---rune-page)
     * [Mastery page](https://github.com/Darker/auto-client/wiki/GUI-description#blind-pick-lobby---mastery-page)
-  * Team builder
-    * Enabled
+  * [Team builder](https://github.com/Darker/auto-client/wiki/GUI-description#team-builder)
+    * [Enabled](https://github.com/Darker/auto-client/wiki/GUI-description#team-builder---enabled)
     * Auto-start
     * Greet new player
     * Lock all
@@ -70,7 +70,12 @@ Will open the masteries editor and select the mastery page number you have chose
 Will click on the Runes dropdown and select the item depending on the number you write in. Note that if there's a scroll bar on your rune page list, this feature will probably not work.
 
 ---
+### Team builder
+Team builder can be automated in the therms of automatically clicking all kinds if accept buttons
 
+ - accept new player in lobby
+ - press start in lobby
+ - press ready in lobby
 
 ### Team builder - Enabled
 ![Team builder - Enabled](http://i.imgur.com/TkJzm7I.png)  
