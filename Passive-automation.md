@@ -14,6 +14,11 @@ Every task will show one of three icons:
 
    Indicates that this action is running right now. While most actions do take just few seconds, some might last longer.
 
+ - ![red square error](https://github.com/Darker/auto-client/raw/master/resources/stopped_error.png) **Stopped with error**
+
+   The automation has been automatically disabled due to an error of some sort. If you click `Enabled` for this action, you'll be able to see the error and decide whether you want to run the action or not.
+
+
 # Implemented actions
 
 Every action has slightly different behaviour which will be described bellow.
