@@ -5,3 +5,9 @@ I'm going to add answers to any questions users had in the past.
 
 ##The program is not doing anything!
   Typically, this happens because you're running PVP.net Client in Administrator mode. For security reasons, OS protects Administrator's windows from non-administrator programs, such as mine. If you want to run PVP.net Client as administrator, you will also have to run the AutoClient as administrator. It is recommended that you do so using [this batch file](https://github.com/Darker/auto-client/blob/master/release_aditional_files/run-as-admin.bat). In version 3, this will be handled automatically for you.
+
+##When I run the jar file, I see a strange error: `A Java Exception has occurred`.
+
+This problem happens to you because you're running an outdated version of Java Runtime Environment (JRE). AutoClient requires Java 1.8, which can be downloaded here: http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
+
+![image description](http://i.stack.imgur.com/1cahY.png)
