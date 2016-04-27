@@ -48,5 +48,16 @@ This will call "bot adc" 3 times with 1000 millisecond (1 second) interval.
     S>s,bot adc,3,1000
 
 
+## Say two things with a delay
+
+This will call "bot adc" 3 times with 1000 millisecond (1 second) interval.
+
+      ╔═ `s` stands for "Say" command
+      ║   ╔═ This is the call text "bot adc"
+      ║   ║     ╔═ `s` stands for `Delay command
+      ║   ║     ║  ╔═ Milliseconds to wait before next command
+    S>s,bot adc;d,2000;s,I picked adc first!
+
+
 
      
