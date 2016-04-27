@@ -19,7 +19,7 @@ Multiple parameters and multiple commands:
 It is up to the command how they handle the parameters. It works very similar to how command line programs have to parse argument input.
 
 # Commands
-Unless command parameter is marked as `**[required]**` it is optional. However keep in mind that when you want to specify an optional parameter, you must specify all those that go before it.
+Unless command parameter is marked as **`[required]`** it is optional. However keep in mind that when you want to specify an optional parameter, you must specify all those that go before it.
 
 ## `s` - Say command
 
@@ -27,12 +27,12 @@ Unless command parameter is marked as `**[required]**` it is optional. However k
 
 Parameters:
 
- - `**[required]**` Text to call
+ - **`[required]`** Text to call
  - `[default 1]` How many times to repeat
  - `[default 200]` Milliseconds delay between repeating
 
 ## `d` - Delay command
- - `**[required]**` Milliseconds delay
+ - **`[required]`** Milliseconds delay
 
 #Practical examples
 Here's few examples I typically use:
