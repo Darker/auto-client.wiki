@@ -10,7 +10,7 @@ Defined call lane text will be called and defined champion name will be searched
 
 # Draft match
 
-Draft matches are currently **not automated**. Champion will not be picked, nor will any runes/masteries be selected.
+Draft matches will be accepted, however draft matches are currently **not automated**. Champion will not be picked, nor will any runes/masteries be selected. **Only accept.**
 
 # Invite lobby
 
