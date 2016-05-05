@@ -4,10 +4,10 @@ This project is dedicated to automation of annoying tasks in the PVP.net Client.
 
 **This wiki always refers to the source code. Some documented features may not yet be available in latest release archive.**
 
-##[Download](https://github.com/Darker/auto-client/raw/master/release/AutoClient.zip)
+##[Download](https://github.com/Darker/auto-client/releases/download/v4.1/AutoClient_v4.1.zip)
  
- - [Latest version](https://github.com/Darker/auto-client/raw/master/release/AutoClient.zip)
- - [All versions](https://github.com/Darker/auto-client/tree/master/release)
+ - [Latest version](https://github.com/Darker/auto-client/releases/latest)
+ - [All versions](https://github.com/Darker/auto-client/releases)
 
 ##Features
 
