@@ -22,3 +22,12 @@ Officially however, this tool is not allowed by Riot. From [Terms of Use](http:/
  > ix. Using any unauthorized third party programs, including mods, hacks, cheats, scripts, bots, trainers and automation programs that interact with the Software in any way, for any purpose, including any unauthorized third party programs that intercept, emulate, or redirect any communication between the Software and Riot Games and any unauthorized third party programs that collect information about the Game by reading areas of memory used by the Software to store information; 
 
 But since it generates fake click events only on PVP.net client and **doesn't interact with the game itself**, it's not network hack and I don't think they would ever care to do anything about it.
+
+##I get an error: java.class.lang.NoClassDefFoundError
+
+If you get this error:
+
+    java.class.lang.NoClassDefFoundError: Could not initialize class cz.autoclient.autoclick.windows.ms_windows.MSWindow
+
+Try to uninstall java and install the latest version of the Java from java official website.
+
