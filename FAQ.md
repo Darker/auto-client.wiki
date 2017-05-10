@@ -23,7 +23,7 @@ Officially however, this tool is not allowed by Riot. From [Terms of Use](http:/
 
 But since it generates fake click events only on PVP.net client and **doesn't interact with the game itself**, it's not network hack and I don't think they would ever care to do anything about it.
 
-##I get an error: java.class.lang.NoClassDefFoundError
+## I get an error: java.class.lang.NoClassDefFoundError
 
 If you get this error:
 
